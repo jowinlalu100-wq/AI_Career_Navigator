@@ -1,3 +1,18 @@
+# AI Career Navigator
+
+A Laravel project for exploring career options using resume information. Start with [the demo notes](demo.md) and [the application code](app/). Use synthetic resumes for local testing.
+
+## Local development
+
+With PHP, Composer, Node.js and npm installed, review the [Composer scripts](composer.json) and [.env.example](.env.example). Use a dedicated local database before running setup. Keep credentials in your local `.env` file.
+
+```sh
+composer run setup
+composer run dev
+```
+
+Run `composer run test` in a separate terminal to check the application.
+
 
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
